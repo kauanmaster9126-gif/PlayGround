@@ -23,6 +23,15 @@
     <section class="right-stack"><div class="weather-card"><span id="weather-icon">☀</span><div><b id="weather-name">CÉU ABERTO</b><small id="temp">27° · GO</small></div></div><div class="nearby-card"><small>POR PERTO</small><strong id="nearby">Praça da Matriz</strong><span id="nearby-hint">Explore a cidade</span></div></section>
     <div id="toast" class="toast"></div>
     <div id="prompt" class="prompt"><kbd>E</kbd><span>Interagir</span></div>
+    <div id="mobile-controls" aria-label="Controles móveis">
+      <div id="joystick" class="joystick"><div id="joystick-stick" class="joystick-stick"></div></div>
+      <div class="mobile-actions">
+        <button id="mobile-greet" class="mobile-action greet" aria-label="Cumprimentar">Olá</button>
+        <button id="mobile-action" class="mobile-action primary" aria-label="Interagir">Ação</button>
+        <button id="mobile-camera" class="mobile-action" aria-label="Trocar câmera">Câmera</button>
+        <button id="mobile-phone" class="mobile-action phone" aria-label="Abrir celular">Celular</button>
+      </div>
+    </div>
     <div id="phone-overlay" class="phone-overlay" aria-hidden="true">
       <div class="phone-frame"><div class="phone-notch"></div><div class="phone-top"><span>ORIZONA</span><span id="phone-time">08:20</span></div><div class="phone-head"><span>Bom dia, viajante</span><b>Vizinhança</b></div><div class="phone-tabs"><button class="tab active" data-tab="feed">Feed</button><button class="tab" data-tab="servicos">Serviços</button><button class="tab" data-tab="perfil">Perfil</button></div><div id="phone-content" class="phone-content"></div><button id="close-phone" class="close-phone">FECHAR <kbd>F</kbd></button></div>
     </div>
