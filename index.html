@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#101a19" />
+  <title>Entre Ruas — Orizona</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="world" aria-label="Jogo sandbox Entre Ruas"></canvas>
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">ER</div><div><strong>ENTRE RUAS</strong><small>ORIZONA · GOIÁS</small></div></div>
+      <div class="location"><span class="live-dot"></span><span id="district">CENTRO</span><i>·</i><span id="clock">08:20</span></div>
+      <button id="phone-button" class="phone-button" title="Abrir celular (F)">▣ <span>CELULAR</span></button>
+    </header>
+    <section class="left-stack">
+      <div class="map-card"><canvas id="minimap" width="180" height="180"></canvas><div class="map-caption"><span>ORIZONA</span><span class="map-north">N ↑</span></div><div id="gps-label" class="gps-label">GPS · sem destino</div></div>
+      <div class="status-card"><div class="status-title"><span>REPUTAÇÃO</span><span id="rep-value">● 12</span></div><div class="rep-track"><i id="rep-fill"></i></div><div class="status-foot"><span>VIDA</span><div class="health-track"><i id="health-fill"></i></div></div></div>
+      <div class="wanted-card"><span>ATENÇÃO</span><div id="wanted-stars">◇ ◇ ◇ ◇ ◇</div></div>
+    </section>
+    <section class="right-stack"><div class="weather-card"><span id="weather-icon">☀</span><div><b id="weather-name">CÉU ABERTO</b><small id="temp">27° · GO</small></div></div><div class="nearby-card"><small>POR PERTO</small><strong id="nearby">Praça da Matriz</strong><span id="nearby-hint">Explore a cidade</span></div></section>
+    <div id="toast" class="toast"></div>
+    <div id="prompt" class="prompt"><kbd>E</kbd><span>Interagir</span></div>
+    <div id="phone-overlay" class="phone-overlay" aria-hidden="true">
+      <div class="phone-frame"><div class="phone-notch"></div><div class="phone-top"><span>ORIZONA</span><span id="phone-time">08:20</span></div><div class="phone-head"><span>Bom dia, viajante</span><b>Vizinhança</b></div><div class="phone-tabs"><button class="tab active" data-tab="feed">Feed</button><button class="tab" data-tab="servicos">Serviços</button><button class="tab" data-tab="perfil">Perfil</button></div><div id="phone-content" class="phone-content"></div><button id="close-phone" class="close-phone">FECHAR <kbd>F</kbd></button></div>
+    </div>
+    <footer class="bottom-hud"><div class="objective"><span class="objective-icon">✳</span><div><small>UM DIA DE CADA VEZ</small><strong id="objective">Dê uma volta pela praça</strong></div></div><div class="controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVER</span><span><kbd>E</kbd> INTERAGIR</span><span><kbd>F</kbd> CELULAR</span><span><kbd>C</kbd> CÂMERA</span></div><div class="camera-label" id="camera-label">CÂMERA · PRÓXIMA</div></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
